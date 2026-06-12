@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fazenda Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <h1>Agro Forte & Sustentável</h1>
+        
+        <div id="hud">
+            <div>💰 Moedas: <span id="money">100</span></div>
+            <div>🌱 Alimento: <span id="food">0</span></div>
+            <div>🔋 Sustentabilidade: <span id="sust">100</span>%</div>
+        </div>
+
+        <div id="farm-grid">
+            <!-- Os canteiros da fazenda serão gerados pelo JavaScript -->
+        </div>
+
+        <div id="controls">
+            <button onclick="changeTool('plant')">🌱 Plantar (Grátis)</button>
+            <button onclick="changeTool('water')">💧 Irrigar Eco (-$10, +Sust)</button>
+            <button onclick="changeTool('fertilize')">🧪 Adubo Químico (-$5, -Sust)</button>
+            <button onclick="changeTool('harvest')">🚜 Colher</button>
+        </div>
+        <p id="msg">Selecione uma ação e clique na terra!</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
